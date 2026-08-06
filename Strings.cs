@@ -20,8 +20,8 @@ internal static class Loc
         : "Manual Crash Dump Generation Settings";
 
     public static string Description1 => Ja
-        ? "右 Ctrl キーを押しながら Scroll Lock キーを 2 回押すことで、\r\nクラッシュダンプ(青画面)を手動生成できるようにします。\r\n(レジストリ CrashOnCtrlScroll を設定します。要管理者権限)"
-        : "Hold the right Ctrl key and press Scroll Lock twice to\r\nmanually trigger a crash dump (blue screen).\r\n(Sets the CrashOnCtrlScroll registry value. Requires admin rights.)";
+        ? "キーボード操作で手動クラッシュダンプ(青画面)を生成できるようにします。\r\n既定: 右 Ctrl キーを押しながら Scroll Lock キーを2回押す\r\nカスタム: 右 Shift キーを押しながら Escape キーを2回押す\r\n(Scroll Lock キーが無いノートPC向け。要管理者権限・要再起動)\r\n※ 既定とカスタムは同時に有効にできません"
+        : "Enable generating a manual crash dump (blue screen) from the keyboard.\r\nDefault: hold the right Ctrl key and press Scroll Lock twice\r\nCustom: hold the right Shift key and press Escape twice\r\n(For laptops without a Scroll Lock key. Requires admin rights and a restart.)\r\n* Default and Custom cannot be active at the same time.";
 
     public static string StatusChecking => Ja ? "現在の状態を確認中..." : "Checking current status...";
     public static string StatusPrefix => Ja ? "現在の状態: " : "Current status: ";
@@ -29,6 +29,14 @@ internal static class Loc
     public static string Disabled => Ja ? "無効" : "Disabled";
     public static string ToggleEnableButton => Ja ? "有効にする" : "Enable";
     public static string ToggleDisableButton => Ja ? "無効にする" : "Disable";
+
+    public static string ModeDefault => Ja ? "既定 (右Ctrl+ScrollLock)" : "Default (Right Ctrl+Scroll Lock)";
+    public static string ModeCustom => Ja ? "カスタム (右Shift+Escape)" : "Custom (Right Shift+Escape)";
+
+    public static string ToggleDefaultEnableButton => Ja ? "既定キーで有効にする" : "Enable default key";
+    public static string ToggleDefaultDisableButton => Ja ? "既定キーを無効にする" : "Disable default key";
+    public static string ToggleCustomEnableButton => Ja ? "カスタムキーで有効にする" : "Enable custom key";
+    public static string ToggleCustomDisableButton => Ja ? "カスタムキーを無効にする" : "Disable custom key";
 
     public static string KeyboardUsbLabel => Ja ? "USB キーボード (kbdhid)" : "USB keyboard (kbdhid)";
     public static string KeyboardPs2Label => Ja ? "PS/2 キーボード (i8042prt)" : "PS/2 keyboard (i8042prt)";
@@ -77,6 +85,14 @@ internal static class Loc
     public static string KeyboardDisabledMessage => Ja
         ? "手動クラッシュダンプ生成を無効にしました。\n設定を反映するには再起動してください。"
         : "Manual crash dump generation has been disabled.\nPlease restart to apply the setting.";
+
+    public static string CustomEnabledMessage => Ja
+        ? "右Shift+Escapeキーの連打で手動クラッシュダンプを生成できるようにしました。\n設定を反映するには再起動してください。"
+        : "Manual crash dump via Right Shift+Escape has been enabled.\nPlease restart to apply the setting.";
+
+    public static string CustomDisabledMessage => Ja
+        ? "カスタムキーでの手動クラッシュダンプ生成を無効にしました。\n設定を反映するには再起動してください。"
+        : "Manual crash dump generation via the custom key combination has been disabled.\nPlease restart to apply the setting.";
 
     public static string DumpEnabledMessage => Ja
         ? "完全メモリダンプを有効にしました。\n設定を反映するには再起動してください。"
