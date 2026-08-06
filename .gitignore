@@ -1,0 +1,15 @@
+## .NET build outputs
+bin/
+obj/
+
+## User-specific files
+*.csproj.user
+*.user
+
+## Visual Studio / Rider
+.vs/
+.idea/
+*.suo
+
+## Local tooling settings
+.claude/settings.local.json
